@@ -107,7 +107,7 @@ fun FolderScreen(vm: AppViewModel, dir: File) {
                         } else {
                             Text("Catch new downloads in this folder?", fontWeight = FontWeight.SemiBold)
                             Spacer(Modifier.height(8.dp))
-                            Button(onClick = { vm.setActive(dir) }) { Text("Catch downloads here") }
+                            Button(onClick = { vm.catchInto(dir) }) { Text("Catch downloads here") }
                         }
                         Spacer(Modifier.height(6.dp))
                         Row(verticalAlignment = Alignment.CenterVertically) {

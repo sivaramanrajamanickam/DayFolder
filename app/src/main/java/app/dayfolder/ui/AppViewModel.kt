@@ -85,7 +85,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun setActive(dir: File) { DayStore.setActiveFolder(ctx, dir); refresh() }
+    fun catchInto(dir: File) { DayStore.setActiveFolder(ctx, dir); refresh() }
     fun stopCatching() { DayStore.setActiveFolder(ctx, null); refresh() }
     fun setCatch(on: Boolean) { DayStore.setCatchEnabled(ctx, on); refresh() }
 
